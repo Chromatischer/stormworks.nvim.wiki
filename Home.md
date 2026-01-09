@@ -1,4 +1,4 @@
-# stormworks.nvim
+## stormworks.nvim
 
 A Neovim plugin that streamlines Stormworks microcontroller and addon script development. It bundles helpers and build tooling inspired by the excellent Stormworks VSCode ecosystem, adds a convenient LÖVE2D-based UI runner, and integrates with lua-language-server for a smooth editing experience.
 

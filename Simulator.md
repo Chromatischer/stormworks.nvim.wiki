@@ -560,4 +560,4 @@ return M
 
 Input simulators provide a powerful way to automate testing and development of Stormworks microcontroller scripts. Choose the function form for simple cases or the table form for advanced features like initialization hooks and debug visualization. Use the context API to control inputs and read state, and leverage hot reloading for rapid iteration.
 
-For more information, see the main [HOME](HOME) or explore the example simulators in the `tests/fixtures/` directory.
+For more information, see the [Main](Home) or explore the example simulators in the `tests/fixtures/` directory.
